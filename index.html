@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виставка котів</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#home">
+                        <img src="images/logo.png" alt="Логотип" style="height: 40px;"> 
+                    </a>
+                </li>
+                <li><a href="#home">Головна</a></li>
+                <li><a href="#about">Про фотографів</a></li>
+                <li><a href="#services">Послуги</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="slider-container">
+        <div class="swiper-container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="images/slide1.jfif" alt="Slide 1">
+                    <div class="slide-content">
+                        <h2>Кіт-підліток</h2> 
+                        <p>Підлітками вважаються коти з 1 року</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="images/slide2.jfif" alt="Slide 2">
+                    <div class="slide-content">
+                        <h2>Допитливий кіт</h2> 
+                        <p>Допитливий із самого малечку</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="images/slide3.jfif" alt="Slide 3">
+                    <div class="slide-content">
+                        <h2>Погляд хижака</h2> 
+                        <p>Погляд дорослого кота</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="banners">
+        <div class="banner">
+            <h3>Кіт-підліток</h3>
+            <p>Про різні етапи життя котів читайте у "Докладніше".</p>
+            <a href="#" class="btn">Докладніше</a>
+        </div>
+        <div class="banner">
+            <h3>Допитлиий кіт</h3>
+            <p>Блог про життя маленього кота Mex'а.</p>
+            <a href="#" class="btn">Докладніше</a>
+        </div>
+        <div class="banner">
+            <h3>Погляд хижака</h3>
+            <p>Стаття про котів та полювання.</p>
+            <a href="#" class="btn">Докладніше</a>
+        </div>
+    </section>
+
+    <section id="contact-form">
+        <h2>Зворотній зв'язок</h2>
+        <form>
+            <label for="name">Ім'я:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Повідомлення:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button type="submit">Надіслати</button>
+        </form>
+    </section>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
